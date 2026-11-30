@@ -9,8 +9,6 @@
 ```go
 package main
 
-import "fmt"
-
 type Competences struct {
 	Primary         []string
 	Secondary       []string
@@ -41,18 +39,18 @@ func main() {
 		},
 	}
 
-	fmt.Printf("Brava's Profile Info:\n")
-	fmt.Printf("Class: %s\n", brava.CharacterClass)
-	fmt.Printf("Title: %s\n", brava.Title)
-	fmt.Printf("Currently studying: %s\n", brava.CurrentStudying)
-	fmt.Println("Current missions:")
+	Printf("Brava's Profile Info:\n")
+	Printf("Class: %s\n", brava.CharacterClass)
+	Printf("Title: %s\n", brava.Title)
+	Printf("Currently studying: %s\n", brava.CurrentStudying)
+	Println("Current missions:")
 	for _, mission := range brava.CurrentMissions {
-		fmt.Printf("- %s\n", mission)
+		Printf("- %s\n", mission)
 	}
-	fmt.Println("Competences:")
-	fmt.Println("  Primary skills:", brava.Competences.Primary)
-	fmt.Println("  Secondary skills:", brava.Competences.Secondary)
-	fmt.Printf("  Secret Technique: %s\n", brava.Competences.SecretTechnique)
+	Println("Competences:")
+	Println("  Primary skills:", brava.Competences.Primary)
+	Println("  Secondary skills:", brava.Competences.Secondary)
+	Printf("  Secret Technique: %s\n", brava.Competences.SecretTechnique)
 }
 ```
 
