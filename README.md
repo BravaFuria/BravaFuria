@@ -9,13 +9,15 @@
 ```go
 package main
 
+import "fmt"
+
 type Competences struct {
 	Primary         []string
 	Secondary       []string
 	SecretTechnique string
 }
 
-type Shusui struct {
+type Brava struct {
 	CharacterClass  string
 	Title           string
 	CurrentStudying string
@@ -24,9 +26,9 @@ type Shusui struct {
 }
 
 func main() {
-	brava := Brava {
+	brava := Brava{
 		CharacterClass:  "Fullstack",
-		Title:           "Innovator",
+		Title:           "Smooth Operator",
 		CurrentStudying: "DevOps",
 		CurrentMissions: []string{
 			"Digital Design Illustrations",
@@ -39,18 +41,20 @@ func main() {
 		},
 	}
 
-	Printf("Brava's Profile Info:\n")
-	Printf("Class: %s\n", brava.CharacterClass)
-	Printf("Title: %s\n", brava.Title)
-	Printf("Currently studying: %s\n", brava.CurrentStudying)
-	Println("Current missions:")
+	fmt.Println("Brava's Profile Info:")
+	fmt.Printf("Class: %s\n", brava.CharacterClass)
+	fmt.Printf("Title: %s\n", brava.Title)
+	fmt.Printf("Currently studying: %s\n", brava.CurrentStudying)
+
+	fmt.Println("Current missions:")
 	for _, mission := range brava.CurrentMissions {
-		Printf("- %s\n", mission)
+		fmt.Printf("- %s\n", mission)
 	}
-	Println("Competences:")
-	Println("  Primary skills:", brava.Competences.Primary)
-	Println("  Secondary skills:", brava.Competences.Secondary)
-	Printf("  Secret Technique: %s\n", brava.Competences.SecretTechnique)
+
+	fmt.Println("Competences:")
+	fmt.Println("Primary skills:", brava.Competences.Primary)
+	fmt.Println("Secondary skills:", brava.Competences.Secondary)
+	fmt.Printf("Secret Technique: %s\n", brava.Competences.SecretTechnique)
 }
 ```
 
