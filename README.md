@@ -3,7 +3,7 @@
 
   <img src="assets/heading.svg" alt="brava-logo"/>
   
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&pause=1000&color=4e85d3&center=true&vcenter=true&random=false&width=940&lines=%20%20%20%20%20Software+Developer;%20%20%20%20%20Data+Science;%20%20%20%20%20System+Analysis;%20%20%20%20%20Linux+Enthusiast;%20%20%20%20%20I+Love+Problem+Solving+proving+math+equations+etc;%20%20%20%20%20my+role+on+a+professional+group+would+be+as+support+I+like+to+teach+and+help;%20%20%20%20%20That's+me;" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&pause=1200&color=4e85d3&center=true&vcenter=true&random=false&width=940&lines=Software+Developer;Full-Stack+Development;Python+%7C+Java+%7C+JavaScript+%7C+TypeScript;Linux+%26+Windows+Environments;Networking+%26+Systems+Analysis;CI%2FCD+%7C+GitHub+Actions;React+%7C+Angular+%7C+Tailwind+CSS;Clean+Code+%26+Software+Engineering;IT+Governance+%26+Project+Management;Fluent+English+%7C+Collaborative+Mindset;Patient+Mentor+%26+Problem+Solver;Always+Learning%2C+Always+Building" alt="Typing SVG" />
 </div>
 
 ```go
